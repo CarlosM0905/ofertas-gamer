@@ -3282,7 +3282,6 @@
   "pc:111328": 6.91,
   "sw:s1:batman arkham knight": 31.23,
   "sw:s2:crymelight": 30.61,
-  "sw:s1:mika and the witch s mountain": 30.58,
   "sw:s1:cilla": 9.55,
   "sw:s1:there s no dinosaurs 2": 10.7,
   "ps:red dead redemption 2": 52.02,
@@ -4177,7 +4176,6 @@
   "sw:s1:pinball lockdown": 7.91,
   "sw:s1:telling lies": 5.99,
   "sw:s1:berserk boy": 24.81,
-  "sw:s1:slime san": 7.2,
   "sw:s1:runbow": 9.08,
   "sw:s1:tavern talk 2 dreamwalker": 18.66,
   "sw:s2:people of note": 18.75,
@@ -4232,7 +4230,6 @@
   "sw:s1:ori and the will of the wisps": 18.9,
   "sw:s1:owlboy": 11.6,
   "pc:189379": 23.27,
-  "pc:96256": 29.35,
   "sw:s1:spelunky": 13.75,
   "pc:206602": 17.89,
   "sw:s1:spelunky 2": 26.63,
@@ -4252,7 +4249,6 @@
   "sw:s1:savant ascent remix": 4.94,
   "pc:97082": 5.21,
   "sw:s1:venba": 9.56,
-  "pc:198268": 10.91,
   "sw:s1:a hat in time": 32,
   "sw:s1:the operator": 20.62,
   "sw:s1:under the island": 22.47,
@@ -4272,7 +4268,6 @@
   "sw:s1:gunbarich": 5.67,
   "sw:s1:battlezone": 10.59,
   "sw:s1:i am the hero": 5.15,
-  "pc:258866": 5.49,
   "sw:s1:dungeons and ducklings": 2.15,
   "sw:s1:gnomdom": 2.15,
   "sw:s1:hidden kittens kingdom of cats": 2.15,
@@ -4309,5 +4304,7 @@
   "sw:s1:backrooms poolrooms": 10.31,
   "sw:s1:unlife": 10.31,
   "sw:s1:shika q": 10.39,
-  "sw:s1:stick to the plan": 10.52
+  "sw:s1:stick to the plan": 10.52,
+  "pc:146786": 3.09,
+  "pc:296392": 20.28
 }
