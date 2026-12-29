@@ -42,7 +42,6 @@
   "sw:s1:urban trial playground": 5.08,
   "sw:s1:urban trial tricky": 6.48,
   "sw:s1:hunting simulator 2": 9.07,
-  "sw:s1:sherlock holmes the awakened": 9.53,
   "pc:206516": 41.16,
   "pc:281345": 34.81,
   "pc:217962": 8.3,
@@ -56,7 +55,6 @@
   "sw:s1:achilles survivor": 6.93,
   "sw:s1:eden genesis": 8.16,
   "sw:s1:the stairwell": 3.18,
-  "sw:s1:achilles legends untold": 7.32,
   "sw:s1:the big journey": 2.16,
   "pc:332562": 69.42,
   "pc:156": 17.33,
@@ -5088,7 +5086,7 @@
   "sw:s1:loco motive": 20.52,
   "sw:s1:story of seasons a wonderful life": 30.5,
   "sw:s1:football tactics glory": 31,
-  "sw:s1:pac man museum": 31.36,
+  "sw:s1:pac man museum": 21.29,
   "sw:s1:batman arkham knight": 31.78,
   "sw:s1:resident evil 6": 30.01,
   "sw:s1:super ufo fighter": 8.41,
@@ -5358,5 +5356,12 @@
   "sw:s1:rabbit raid": 9.3,
   "sw:s1:empty shell": 9.98,
   "sw:s1:self delusion": 10.29,
-  "sw:s1:the amazing shinsengumi heroes in love": 11.03
+  "sw:s1:the amazing shinsengumi heroes in love": 11.03,
+  "pc:283424": 104.83,
+  "sw:s2:dogpile": 22.94,
+  "pc:218721": 0,
+  "sw:s1:art sqool": 8.58,
+  "sw:s1:i see red": 4.28,
+  "sw:s1:counterattack uprising": 4.53,
+  "sw:s1:pictopull": 4.8
 }
